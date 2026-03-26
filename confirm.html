@@ -1,0 +1,69 @@
+ <!DOCTYPE html>
+    <html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> 
+
+<head>
+<a href="form.html" style="position: absolute; margin-top: 40px; margin-left: 40px;  color: white;text-decoration: none; ">Back to Home Page</a>
+      
+</head>
+<body>
+<div class="success" style="background-color: brown; height: 1000px;">
+<div style=" position: absolute; margin-top: 60px; height: 380px; width: 590px; border-radius: 5px; border-style: solid; border-color: maroon; margin-left: 400px; border-radius: 10px; background-image:url( 1116146294-login-page-background-image-112.jpg);">
+
+<h1 style="position: absolute; display: inline; margin-top: 40px; margin-left: 80px; color: black;" >Holder's Name:</h1><input type="text" style="position: absolute; margin-left: 330px; margin-top: 45px; padding: 5px; background-color:  rgba(225, 225, 225, 0.664) ;  border-radius: 10px; border-style: solid;  " id="name"><br>
+  <h1 style="position: absolute; display: inline; margin-top: 65px; margin-left: 80px; color: black;" >Total amount:</h1><input type="number" style="position: absolute; margin-left: 330px; margin-top: 70px; padding: 5px; background-color:  rgba(225, 225, 225, 0.664) ;  border-radius: 10px; border-style: solid; " id="amount">
+         
+         
+<h2 style=" margin-top: 120px; display: inline ;position: absolute; margin-left: 100px;  color: black;" >Transaction Id :</h2 > <input type="number"  style="margin-left: 330px; position: absolute; margin-top: 120px; padding: 7px; background-color:  rgba(225, 225, 225, 0.664) ;  border-radius: 10px; border-style: solid;"><br>
+<h2 style=" margin-top: 150px ; display: inline; position: absolute; margin-left: 145px; color: black;">OTP:</h2><input type="number" style=" margin-left: 330px; margin-top: 150px; position: absolute; padding: 7px ; background-color:  rgba(225, 225, 225, 0.664) ;  border-radius: 10px; border-style: solid; background-color:  rgba(225, 225, 225, 0.664) ;  border-radius: 10px; border-style: solid;">
+  <label style="position: absolute; display: inline; margin-top: 200px; font-size: 30px; margin-left: 20px">RoomNo:</label><input type="number" style="position: absolute; margin-left: 140px; margin-top: 200px; height: 30px; width: 70px; background-color:  rgba(225, 225, 225, 0.664) ;  border-radius: 10px; border-style: solid;" id="roomno"><label style="position: absolute; margin-left: 220px; display: inline; margin-top: 205px; font-size: 25px; ">ROOMS:</label><input type="number" style="position: absolute; margin-left: 320px; margin-top: 200px; width: 70px; height: 30px; background-color:  rgba(225, 225, 225, 0.664) ;  border-radius: 10px; border-style: solid;" id="rooms"><label style="position: absolute; margin-top: 200px; margin-left: 420px; width: 70px; font-size: 30px;" >Date:</label><input type="date" style="position: absolute; margin-left: 490px; margin-top: 200px; width: 70px; height: 30px; background-color:  rgba(225, 225, 225, 0.664) ;  border-radius: 10px; border-style: solid;" id="date">
+
+<div class="bear" style="position: absolute; display: inline; margin-top: 285px; margin-left: 160px; font-weight: 3000; font-size: 30px;  " >PAYMENT</div> <button  class="confirm" id="myButton" onclick="generateSlip()" >Confirmation</button>
+      
+      
+      
+</div>
+   
+
+    <div class="overlay " id="overlay">
+       <div class="slip" id="slip">
+        <h2>Confirmation Slip</h2>
+        <p><b class="bname">Name:</b><span id="rname"> </span></p>
+        <p><b class="broom">Room No:</b><span id="rroom"> </span></p>
+        <p><b class="bamount">Total Amount ₹: <span id="ramount"> </span></p>
+        <p><b class="brooms">No of Rooms:</b><span id="rrooms"> </span></p>
+        <p><b class="bdate">Date:</b><span id="rdate"> </span></p>
+       </div>
+
+
+      
+    
+ <button class="Close-btn" onclick="closeSlip()">Close</button>
+       <button id="down-btn" onclick="showAndDownload()">Download  <i class="fa-solid fa-cloud-arrow-down" style="position: absolute; margin-left: 5px;" ></i></button>
+      </div>
+  
+
+</div>
+    </body>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" ></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    
+    <script src="home.js"></script>
+         
+              
+    <button onclick="window.location.href='home.html'">Go home</button>
+
+
+
+
+
+
+
+
+
+
+
+

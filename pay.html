@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    <head>
+<div class="newyear">
+    <h1> BE LUXURIOUS IN AFFORDABLE</h1>
+</div>
+    </head>
+<body>
+
+        <div class="box" style="position: absolute; height: 320px;  width:  400px;  margin-top: 40px; margin-left: 50px;">
+              <h2 style="position: absolute; margin-left:120px;">Room payment</h2>
+            <lablel style="position: absolute; margin-top: 70px; margin-left: 50px;">Room No :</lablel>
+            <input type="text" id="roomnothing" placeholder="Eneter Room No">
+            <label style="position: absolute; margin-top: 140px; margin-left: 50px;">price ($ ):</label>
+            <input type="number" id="roomprice" placeholder="Enter Room price">
+            <label style="position: absolute; margin-top: 210px; margin-left:50px;">GST(%) :</label>
+            <input type="number" id="goods" placeholder="Enter Your GST">
+            <button  id="calculatebtn" style="margin-top: 270px; background-color: thistle; margin-left: 160px; padding: 5px; cursor: pointer;" onclick="calculateTotal()">Calculate Total</button>
+           <div id="output" style="color: black; font-size: 1.5rem; margin-top: 40px; margin-left: 20px;"></div>
+           
+            <button style="position: absolute; padding: 5px; background-color: brown; margin-top: 60px; margin-left: 120px; color: white; cursor: pointer;"   onclick="generateQRCode()" >Proceed payment</button>
+                
+               
+
+        </div>
+
+          <h3 style="position: absolute; margin-top:500px ; margin-left: 20px;"><span  id="display" style="position: absolute; margin-top: 230px; margin-left: 190px;"></span></h3>
+         
+         
+          <div id="qrcode"  > </div>
+          <div style="position: absolute; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; font-size: 25px; margin-top: 760px; margin-left: 160px;">Scan and Pay</div>
+
+
+            
+    <div style=" background-color: rgb(221, 216, 216); height: 100px; width: 100%; position: absolute; margin-top: 800px;">
+
+       <div style="font-size: 50px;   display: flex; margin-top: 25px; margin-left: 200px; font-style: oblique; font-weight: 700; background-color: ;">   ONLINE'PAY
+        <h1 style="font-size:25px;   margin-top: 15px; display:flex; margin-left:20px;  ">fast and secure payment</h1>
+
+       </div>
+      <div style="height: 10px; width: 100%; background-color: darkgreen; margin-top: 10px; position: absolute;">
+
+        <div style="height: 1000px; width: 100%; background: white; margin-top: 10px;">
+            <div style="position: absolute; height: 740px; width: 1300px; background-color: lightgray; margin-top: 30px; margin-left:  30px; border-radius: 10px; border-width: 2px; border-color: gray; border-style: solid;">
+                <h2 style="position: absolute; margin-top: 20px; margin-left: 40px;"> Pay With a  Credit/DebitCard</h2>
+                 <h3 style="position: absolute; margin-top: 80px; background-color: rgb(128, 157, 158); padding: 10px; padding-left: 10px; padding-right: 300px; border-width: 2px; border-radius: 10px; border-color: cornflowerblue; border-style: solid; margin-left: 35px; text-align: right;"> Your  Card Number kept 100% Secure and Only used this Transaction.</h3>
+                 <h3 style="position: absolute; margin-top: 170px; margin-left: 50px;">Cards Accepted:</h3>
+                 <h3 style="position: absolute; display: inline; margin-top: 250px; margin-left: 50px;">Card Number* :</h3><input type="number" style="position: absolute; margin-left: 200px; margin-top: 250px; margin-left: 200px; padding: 5px; padding-right: 150px; " placeholder="VISA/MasterCard">
+                  <h3 style="position: absolute; margin-top: 330px; margin-left: 50px; ">Expiration Date*:</h3> <input type="date" style="position: absolute; margin-top: 330px; margin-left: 200px; padding: 5px; padding-right: 100px;">
+                  <h3 style="position: absolute; margin-top: 420px; margin-left: 50px;">CW2/CVC2*:</h3><input type="number" style="position: absolute; margin-top: 420px; margin-left: 200px; padding: 5px; padding-right: 40px;">
+                 
+                 
+                  <div style="position: absolute; border-width: 4px; border-style: solid; width: 300px; height: 80px; border-color: red; margin-top: 500px; margin-left: 160px; background-color: white;">
+                  
+                    <button style="position: absolute; margin-top: 20px; margin-left:80px ; padding: 8px; display: inline; background-color: rgb(4, 128, 4); color: white; font-weight: bold; font-size: 15px; text-decoration: none; color: white;">
+                     
+                     <a href="" style="text-decoration: none; color: white;" onclick="showPopup(event)"> Pay for Booking</a>
+                    </button>
+                  
+
+                    
+                  </div>
+                  <div>
+
+                
+                </div>
+
+
+                <div style="position: absolute; height: 50px; width: 50px; border-radius: 50%; background-color: red; margin-top: 160px; margin-left: 400px; opacity: 0.8; "></div>
+                <div style="position: absolute; height: 50px; width: 50px; border-radius: 50%; background-color: orangered; margin-top: 160px; margin-left: 430px; opacity: 0.8;"> </div>
+            <div style="position: absolute; font-size: 20px; margin-top: 210px; margin-left: 395px;">mastercard</div>
+            <div class="visa">VISA</div>
+            </div>
+            <div style="position: absolute; height: 25px; width: 25px; background-color: steelblue ; border-radius: 50%; text-align: center; margin-left: 2px; color: white; font-size: 20px; margin-top: 455px; margin-left: 480px;">?</div>
+            <section style="margin-top: 640px; position: absolute; margin-left: 150px; height: 120px; width: 1100px; background-color: darkgray;">
+                <div style="position: absolute; color: red; font-weight: 40; font-size: 30px; margin-top: 20px; margin-left: 120px;">TIPS:</div>
+                  <p style="position: absolute; display: inline; margin-top: 25px; font-size: 20px; margin-left: 200px;">
+                    This Transaction will appear on Your bill as <h3 style="position: absolute; margin-top: 25px; margin-left: 560px; color: red; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">"ONLine Pay Homtel"</h3> <p style="position: absolute; font-size: 20px; margin-top: 25px; margin-left: 750px;">.It might however</p><br>
+                    <p style="position: absolute; font-size: 20px; margin-top: 50px; margin-left: 220px;">depending on Your card issuing , appear slightly  different.</p>
+                  </p>
+            </section>
+
+            <img src="7-presenting-debit-card-cartoon-clipart-removebg-preview.png" style="position: absolute;  height: 400px; width: 300px; margin-left: 800px; margin-top: 200px; " >
+       
+          </div>
+
+
+    
+    </div>
+     
+
+
+    
+
+
+
+</div>
+ <div class="popup-overlay" id="popup">
+                      <div class="popup-box">
+                        <div class="popup-header">Easy 6.0</div>
+                            <div class="popup-content">Transaction Id is
+                              <span id="txnId"></span><br>
+                                 please make a note of this number which is important for any future refrence and incomplete payment updation<br><br>
+                                <a href="confirm.html"> <button class="popup-button" onclick="goNextPage()">Ok</button></a>
+                            </div>
+
+                      </div>
+                    </div>
+                  
+
+<script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+    
+
+<img src="beautiful-abstract-red-yellow-blue-pencil-drawing-floral-design-background-beautiful-generative-ai-aig32_31965-210558.avif" style="height: 1600px;">
+</body>
+
+<script src="home.js"></script>
+
+
+
+

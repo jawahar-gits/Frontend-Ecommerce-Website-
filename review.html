@@ -1,0 +1,52 @@
+ <!DOCTYPE html>
+    <html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">   
+
+<head>
+
+</head>
+
+
+<body>
+
+     <h2 style="position: absolute;  margin-top: 100px; margin-left: 500px; font-size: 50px;">Give Your Review</h2>
+
+    <!-- Star Rating -->
+    <div style="position: absolute; margin-top: 380px; margin-left: 650px;" id="star-container">
+        <span class="stars" data-value="1">★</span>
+        <span class="stars" data-value="2">★</span>
+        <span class="stars" data-value="3">★</span>
+        <span class="stars" data-value="4">★</span>
+        <span class="stars" data-value="5">★</span>
+    </div>
+
+    <br>
+
+    <!-- Review Form -->
+    <form  style="position: absolute; display: flex; margin-top: 200px; margin-left: 500px;" id="reviewForm"
+           action="http://localhost:3000/addreview" method="POST" >
+
+        <input name="username" style="position: absolute; height: 40px; padding-right: 40px; margin-left: 150px;">
+        <input style="position:absolute ; height: 40px ; margin-top: 50px; margin-left: 150px; padding-right: 40px;" type="text" name="rating" id="ratingValue">
+        <textarea style="height: 42px; margin-top: 100px; padding-right: 200px;" name="review" id="reviewText" placeholder="Write your review..." required></textarea>
+        <br><br>
+        <button style="margin-top: 101px; height: 40px; margin-left: 30px; background-color: rgb(82, 3, 3); color: white; padding: 10px; cursor: pointer; " type="submit">Submit Review</button>
+    </form>
+
+    <div style="height: 40px; width: 150px; background-color: cornflowerblue;  margin-top: 389px; margin-left: 480px;  position: absolute; font-size: 35px; padding: 2px; align-items: center;">
+         Rate Here
+    </div>
+
+    <h1 style="position: absolute; margin-top: 250px; margin-left: 500px">Mail Id :</h1>
+    <h1 style="position: absolute; margin-top: 200px; margin-left: 480px">UserName :</h1>
+
+    <img style="position: ; " src="wp6639826.jpg" alt="">
+
+
+
+</body>
+
+<script src="home.js"></script>
+<script src="server.js"></script>
